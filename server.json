@@ -3,22 +3,22 @@
   "name": "io.github.ver-1000000/discord-rpc-mcp",
   "title": "Discord RPC MCP",
   "description": "Read Discord channels, follow new messages and control calls from your AI assistant.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "repository": {
     "url": "https://github.com/ver-1000000/discord-rpc-mcp",
     "source": "github"
   },
   "icons": [
     {
-      "src": "https://raw.githubusercontent.com/ver-1000000/discord-rpc-mcp/v1.1.0/assets/icon.png",
+      "src": "https://raw.githubusercontent.com/ver-1000000/discord-rpc-mcp/v1.1.1/assets/icon.png",
       "mimeType": "image/png"
     }
   ],
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/ver-1000000/discord-rpc-mcp/releases/download/v1.1.0/discord-rpc-mcp-v1.1.0.mcpb",
-      "fileSha256": "65b1365cc1bdf37fe3eaa8caf0a99066b707ec4737d8778e86fe9df354fef126",
+      "identifier": "https://github.com/ver-1000000/discord-rpc-mcp/releases/download/v1.1.1/discord-rpc-mcp-v1.1.1.mcpb",
+      "fileSha256": "d770aa41de91d6d489bb798a7fdd5fdb27533a208ad1334c97c5f63a3f07d0b5",
       "transport": {
         "type": "stdio"
       }
